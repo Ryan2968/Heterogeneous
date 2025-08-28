@@ -54,6 +54,11 @@ dependencies {
     implementation(project(mapOf("path" to ":sdk")))
     //add navigation
     implementation(libs.androidx.navigation.compose)
+    //add camera files
+    implementation(libs.androidx.camera.lifecycle)
+    implementation(libs.androidx.camera.view)
+    implementation("androidx.camera:camera-core:1.4.2")
+    implementation("androidx.camera:camera-camera2:1.4.2")
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
